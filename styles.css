@@ -148,10 +148,8 @@ h1 {
 }
 .page-title { margin-top: var(--double); font-size: 2.75rem; }
 
-/* Intro block: name, then the two lines that belong to it. */
+/* Intro block: name, then the line that belongs to it. */
 .intro { margin-top: var(--line); }
-.seeking { color: var(--muted); }
-.seeking a { color: var(--fg); }
 .lede { margin-top: var(--half); font-size: 1.375rem; line-height: 1.45; }
 
 /* Sections and headings */
